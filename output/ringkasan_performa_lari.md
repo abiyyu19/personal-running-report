@@ -1,6 +1,6 @@
 # 🏃‍♂️ Laporan Analisis & Evaluasi Latihan Lari (Auto-Generated)
 
-Laporan ini di-generate secara otomatis berdasarkan ekstraksi **67 sesi lari (.fit files)** terbaru.
+Laporan ini di-generate secara otomatis berdasarkan ekstraksi **69 sesi lari (.fit files)** terbaru.
 
 ---
 
@@ -8,10 +8,10 @@ Laporan ini di-generate secara otomatis berdasarkan ekstraksi **67 sesi lari (.f
 
 | Metrik | Nilai | Keterangan |
 | :--- | :--- | :--- |
-| **Total Sesi Lari** | **67 sesi** | Konsistensi latihan Anda |
-| **Total Jarak Tempuh** | **341.02 km** | Akumulasi jarak keseluruhan |
-| **Total Waktu Latihan** | **48 jam 19 menit** | Investasi waktu kardio Anda |
-| **Total Kalori Terbakar** | **29,860 kcal** | Energi yang telah dibakar |
+| **Total Sesi Lari** | **69 sesi** | Konsistensi latihan Anda |
+| **Total Jarak Tempuh** | **346.15 km** | Akumulasi jarak keseluruhan |
+| **Total Waktu Latihan** | **49 jam 4 menit** | Investasi waktu kardio Anda |
+| **Total Kalori Terbakar** | **30,309 kcal** | Energi yang telah dibakar |
 | **Overall Pace (Rata-rata)**| **8:30 /km** | Kecepatan rata-rata tertimbang |
 | **Rata-rata Detak Jantung** | **149.3 bpm** | Indikator intensitas rata-rata |
 | **Rata-rata Kadensi** | **148.2 spm** | Frekuensi putaran kaki |
@@ -23,11 +23,11 @@ Berikut adalah 5 sesi lari terakhir Anda:
 
 | Tanggal | Jarak (km) | Waktu | Pace (/km) | Avg HR | Kadensi |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| 25 Oct 2026 | 5.10 | 41:17 | 8:05 | 151 | 151.5 |
-| 01 Nov 2026 | 5.11 | 38:11 | 7:28 | 159 | 154.3 |
 | 03 Nov 2026 | 5.30 | 57:52 | 10:55 | 134 | 121.1 |
 | 10 Nov 2026 | 5.10 | 42:03 | 8:14 | 151 | 142.6 |
 | 12 Nov 2026 | 5.05 | 41:20 | 8:11 | 149 | 154.4 |
+| 21 Nov 2026 | 2.00 | 16:04 | 8:01 | 154 | 155.1 |
+| 24 Nov 2026 | 3.13 | 29:25 | 9:23 | 144 | 141.3 |
 
 ---
 
